@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 480" width="260" height="480" role="img" aria-label="Cartoon school girl in Global School Rahuri uniform">
+  <defs>
+    <linearGradient id="girlBgGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFCA55" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="girlSkirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3E7A"/>
+      <stop offset="100%" stop-color="#10254B"/>
+    </linearGradient>
+    <linearGradient id="girlBag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#142D59"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0D1E3D" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="130" cy="456" rx="72" ry="12" fill="#0D1E3D" fill-opacity="0.26"/>
+
+  <!-- Decorative twinkling stars around character -->
+  <path d="M36 92 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#FFCA55"/>
+  <path d="M222 140 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#FFCA55"/>
+  <circle cx="44" cy="215" r="5" fill="#93C5FD" fill-opacity="0.75"/>
+  <circle cx="220" cy="72" r="4" fill="#FDE68A" fill-opacity="0.85"/>
+
+  <g filter="url(#softShadow)">
+    <!-- Backpack behind shoulders -->
+    <rect x="76" y="166" width="108" height="106" rx="22" fill="url(#girlBag)"/>
+    <rect x="88" y="196" width="84" height="58" rx="14" fill="#1E40AF" stroke="#FFCA55" stroke-width="2.5"/>
+
+    <!-- Back Pigtails / Braids -->
+    <path d="M84 95 C56 105, 48 148, 56 184 C60 198, 72 198, 74 182 C76 156, 78 128, 92 114 Z" fill="#1F2430"/>
+    <path d="M176 95 C204 105, 212 148, 204 184 C200 198, 188 198, 186 182 C184 156, 182 128, 168 114 Z" fill="#1F2430"/>
+    <!-- Braid segments -->
+    <ellipse cx="62" cy="142" rx="10" ry="12" fill="#2A3040"/>
+    <ellipse cx="60" cy="164" rx="9" ry="11" fill="#1F2430"/>
+    <ellipse cx="198" cy="142" rx="10" ry="12" fill="#2A3040"/>
+    <ellipse cx="200" cy="164" rx="9" ry="11" fill="#1F2430"/>
+    <!-- Yellow Hair Ribbons -->
+    <circle cx="76" cy="108" r="8" fill="#FFCA55"/>
+    <path d="M70 108 L56 100 L60 116 Z" fill="#F5B82E"/>
+    <circle cx="184" cy="108" r="8" fill="#FFCA55"/>
+    <path d="M190 108 L204 100 L200 116 Z" fill="#F5B82E"/>
+
+    <!-- Legs & White Socks -->
+    <rect x="98" y="348" width="22" height="72" rx="10" fill="#E6A57E"/>
+    <rect x="140" y="348" width="22" height="72" rx="10" fill="#E6A57E"/>
+    <rect x="97" y="390" width="24" height="36" rx="6" fill="#FFFFFF"/>
+    <rect x="139" y="390" width="24" height="36" rx="6" fill="#FFFFFF"/>
+    <!-- Stripes on socks -->
+    <rect x="97" y="395" width="24" height="4" fill="#142D59"/>
+    <rect x="139" y="395" width="24" height="4" fill="#142D59"/>
+
+    <!-- School Shoes -->
+    <path d="M92 426 C92 418, 124 418, 124 428 L124 440 C124 445, 90 446, 88 438 C86 432, 88 428, 92 426 Z" fill="#1E293B"/>
+    <path d="M136 428 C136 418, 168 418, 168 426 C172 428, 174 432, 172 438 C170 446, 136 445, 136 440 Z" fill="#1E293B"/>
+    <rect x="98" y="424" width="18" height="4" rx="2" fill="#475569"/>
+    <rect x="144" y="424" width="18" height="4" rx="2" fill="#475569"/>
+
+    <!-- Waving Left Arm (viewer's left) -->
+    <path d="M88 184 C62 174, 42 150, 38 122" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M64 166 C52 154, 42 138, 38 122" stroke="#E6A57E" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <!-- Hand waving -->
+    <circle cx="36" cy="116" r="12" fill="#E6A57E"/>
+    <ellipse cx="29" cy="107" rx="4" ry="7" transform="rotate(-20 29 107)" fill="#E6A57E"/>
+    <ellipse cx="36" cy="104" rx="4" ry="8" fill="#E6A57E"/>
+    <ellipse cx="43" cy="107" rx="4" ry="7" transform="rotate(18 43 107)" fill="#E6A57E"/>
+
+    <!-- White Shirt Torso -->
+    <path d="M86 174 C86 164, 174 164, 174 174 L178 258 L82 258 Z" fill="#FFFFFF"/>
+
+    <!-- Navy Pinafore Straps & Skirt -->
+    <rect x="96" y="172" width="18" height="80" rx="5" fill="url(#girlSkirt)"/>
+    <rect x="146" y="172" width="18" height="80" rx="5" fill="url(#girlSkirt)"/>
+    <path d="M88 232 L172 232 L192 356 C152 368, 108 368, 68 356 Z" fill="url(#girlSkirt)"/>
+    <!-- Skirt pleats -->
+    <line x1="106" y1="262" x2="96" y2="358" stroke="#0B1933" stroke-width="2.5" stroke-opacity="0.55"/>
+    <line x1="130" y1="262" x2="130" y2="362" stroke="#0B1933" stroke-width="2.5" stroke-opacity="0.55"/>
+    <line x1="154" y1="262" x2="164" y2="358" stroke="#0B1933" stroke-width="2.5" stroke-opacity="0.55"/>
+    <!-- Waist belt with yellow buckle -->
+    <rect x="86" y="230" width="88" height="14" rx="5" fill="#10254B"/>
+    <rect x="122" y="229" width="16" height="16" rx="4" fill="#FFCA55"/>
+
+    <!-- Collar & Tie -->
+    <polygon points="110,168 130,188 118,194" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <polygon points="150,168 130,188 142,194" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <polygon points="124,184 136,184 139,232 130,242 121,232" fill="#2563EB"/>
+    <line x1="123" y1="202" x2="137" y2="196" stroke="#FFCA55" stroke-width="3"/>
+    <line x1="122" y1="218" x2="138" y2="212" stroke="#FFCA55" stroke-width="3"/>
+    <circle cx="130" cy="184" r="6" fill="#142D59"/>
+
+    <!-- School Crest on Pinafore -->
+    <path d="M149 200 L161 200 L161 211 C161 216, 155 219, 155 219 C155 219, 149 216, 149 211 Z" fill="#FFCA55" stroke="#FFFFFF" stroke-width="1.4"/>
+
+    <!-- Right Arm holding Colorful Books -->
+    <path d="M172 184 C194 202, 200 232, 184 256" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M188 228 C190 244, 186 254, 174 260" stroke="#E6A57E" stroke-width="15" stroke-linecap="round" fill="none"/>
+
+    <!-- Books held by girl -->
+    <g transform="translate(154, 232) rotate(-10)">
+      <rect x="0" y="0" width="54" height="38" rx="6" fill="#FFCA55" stroke="#142D59" stroke-width="2"/>
+      <rect x="4" y="6" width="46" height="28" rx="4" fill="#2563EB"/>
+      <rect x="10" y="13" width="28" height="4" rx="2" fill="#FFFFFF"/>
+      <rect x="10" y="21" width="20" height="3" rx="1.5" fill="#FFCA55"/>
+    </g>
+    <circle cx="176" cy="260" r="11" fill="#E6A57E"/>
+
+    <!-- Neck -->
+    <rect x="118" y="142" width="24" height="30" rx="10" fill="#E6A57E"/>
+
+    <!-- Head & Face -->
+    <ellipse cx="130" cy="108" rx="44" ry="46" fill="#E6A57E"/>
+    <!-- Ears -->
+    <circle cx="85" cy="112" r="9" fill="#E6A57E"/>
+    <circle cx="175" cy="112" r="9" fill="#E6A57E"/>
+    <circle cx="85" cy="114" r="3" fill="#FFCA55"/>
+    <circle cx="175" cy="114" r="3" fill="#FFCA55"/>
+
+    <!-- Hair Bangs -->
+    <path d="M84 102 C84 62, 176 62, 176 102 C164 82, 146 78, 130 88 C114 78, 96 82, 84 102 Z" fill="#1F2430"/>
+    <path d="M98 68 C118 54, 148 56, 164 70" stroke="#334155" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+    <!-- Expressive Eyes -->
+    <ellipse cx="112" cy="108" rx="7.5" ry="9" fill="#1E293B"/>
+    <ellipse cx="148" cy="108" rx="7.5" ry="9" fill="#1E293B"/>
+    <circle cx="114.5" cy="104.5" r="2.8" fill="#FFFFFF"/>
+    <circle cx="150.5" cy="104.5" r="2.8" fill="#FFFFFF"/>
+    <circle cx="110" cy="111" r="1.3" fill="#FFFFFF"/>
+    <circle cx="146" cy="111" r="1.3" fill="#FFFFFF"/>
+    <!-- Eyebrows -->
+    <path d="M102 95 Q112 90 120 94" stroke="#1F2430" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+    <path d="M140 94 Q148 90 158 95" stroke="#1F2430" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Rosy Cheeks & Happy Smile -->
+    <ellipse cx="99" cy="121" rx="7" ry="4.2" fill="#F472B6" fill-opacity="0.45"/>
+    <ellipse cx="161" cy="121" rx="7" ry="4.2" fill="#F472B6" fill-opacity="0.45"/>
+    <path d="M115 126 Q130 140 145 126" stroke="#9A3412" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M118 128 Q130 137 142 128 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
